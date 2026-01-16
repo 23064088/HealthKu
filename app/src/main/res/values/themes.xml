@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MADAssignment" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_btn_color</item>
+        <item name="colorPrimaryVariant">@color/pressed_primary_btn_color</item>
+        <item name="colorOnPrimary">@color/font_color_light</item> <!-- Text color -->
+
+    </style>
+
+    <style name="roundedImageViewRounded">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Theme.MADAssignment" parent="Base.Theme.MADAssignment" />
+</resources>

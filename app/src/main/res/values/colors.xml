@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Color Codes -->
+    <color name="bg_color">#BBDEFB</color>
+    <color name="primary_btn_color">#2196F3</color>
+    <color name="pressed_primary_btn_color">#1A237E</color>
+    <color name="primary_button_disabled">#5A5A5A</color>
+    <color name="secondary_btn_color">#D5D5D5</color>
+    <color name="secondary_button_disabled">#4D4B4B</color>
+    <color name="pressed_secondary_btn_color">#999999</color>
+
+    <!-- Font Color Codes -->
+    <color name="font_color_dark">#0F0F0F</color>
+    <color name="font_color_light">#F0F0F0</color>
+
+    <!-- Border Color Code -->
+    <color name="border_color">#D9D9D9</color>
+</resources>
